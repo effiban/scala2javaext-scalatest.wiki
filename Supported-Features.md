@@ -2,12 +2,31 @@
 
 When deployed, the extension will be automatically enabled for any source file which includes an import starting with **org.scalatest**.
 
+## Class and File Names
+
+ScalaTest has several different testing styles, each with its own hierarchy of framework classes that are extended by the test classes.  
+Although there is no strict convention, many developers name their test classes using the same suffix as the chosen style.  
+Therefore it is likely that a ScalaTest class will end in `Spec` or `Suite` instead of `Test` which is the JUnit convention.  
+The extension attempts to recognize this, and automatically renames both the class and corresponding filename to end in `Test`.
+
+## Before / After methods
+
+ScalaTest supports several flavors of before / after methods, which have a similar function to the JUnit methods which are annotated accordingly.  
+Below are the methods supported by the extension, and their JUnit equivalents (showing declarations only).  
+Note that the 'All' methods should be `static` in JUnit, but currently the extension is not able to automatically add this:
+
+| ScalaTest | JUnit |
+| --------- | ----- |
+| `protected def beforeEach(): Unit` | `@BeforeEach protected void beforeEach()` |  
+| `protected def afterEach(): Unit` | `@AfterEach protected void afterEach()` |  
+| `protected def beforeAll(): Unit` | `@BeforeAll protected void beforeAll()` |  
+| `protected def beforeEach(): Unit` | `@AfterAll protected void afterAll()` |  
+
 ## Test Declarations
 
-In ScalaTest, tests are declared by so-called "registration" methods that run as part of the test class constructor.  
-There are several different styles supported for test registrations.  
-This extension will transform each supported style into a corresponding JUnit 5 test method or inner test class.  
-The supported styles are:  
+In ScalaTest, tests are declared by invoking so-called "registration" methods that run as part of the test class constructor.  
+This extension will transform each such _invocation_ into a corresponding JUnit 5 test method _declaration_ or inner test class.  
+There are several different styles supported for test registrations, each with its own hierarchy of traits/ base classes that should be extended by the test class. The supported styles (by trait name) are:  
 * `FeatureSpec`
 * `FunSpec`
 * `FunSuite`
@@ -15,7 +34,7 @@ The supported styles are:
 * `FreeSpec`
 * `WordSpec`
 
-To see examples of the translated styles, refer to the integration tests.
+To see examples of the translations, refer to the integration tests.
 
 ## Assertions
 
