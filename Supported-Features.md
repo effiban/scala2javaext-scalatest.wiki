@@ -34,7 +34,13 @@ There are several different styles supported for test registrations, each with i
 * `FreeSpec`
 * `WordSpec`
 
-To see examples of the translations, refer to the integration tests.
+Additional supported features:
+* The name of the test will be translated into the JUnit `@DisplayName` annotation.
+* The tags defined in ScalaTest will be translated into JUnit `@Tag` annoptations.
+* Ignored tests in ScalaTest will be translated into JUnit `@Ignore` annotations.
+
+
+For detailed examples, refer to the integration tests.
 
 ## Assertions
 
