@@ -6,6 +6,7 @@ The only thing it will do is properly translate the parameters passed to the tes
 * There is no support for `OptionValues`, `EitherValues` and `TryValues` because:
   * The extension currently cannot infer types of complex expressions and cannot know for certain when to translate the methods of these traits.
   * The translation itself requires an assertion which is complicated.
+* There is no support for `inside`
 
 ## Limitations
 * The ScalaTest `before()` and `after()` methods are unsupported (only `beforeEach()` and `afterEach()`). It is assumed that they should be sufficient for most cases.
