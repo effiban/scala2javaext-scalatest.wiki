@@ -72,6 +72,7 @@ Their structure can be (simplistically) described as containing the following th
 
 The extension will translate each assertion into an (almost) equivalent call to Hamcrest `assertThat`, with the `actual` expression + a corresponding Hamcrest matcher.  
 Nested and composite matchers are also translated into Hamcrest equivalents.  
+The extension supports most of the commonly-used matchers, but there are many exceptions (see "Limitations" page).
 
 Examples:  
 
