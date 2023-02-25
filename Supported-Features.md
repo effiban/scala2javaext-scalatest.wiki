@@ -24,7 +24,7 @@ The assertions can be broadly be separated into basic assertions, and more compl
 
 ### Basic Assertions
 
-Here are some examples of basic assertions and their JUnit/Hamcrest equivalents.
+Here are some examples of basic assertions and their JUnit/Hamcrest equivalents.  
 (Note that Hamcrest is preferred over JUnit as a deliberate design choice, and is always used when a reasonable analog exists).
 
 | ScalaTest | JUnit/Hamcrest |
