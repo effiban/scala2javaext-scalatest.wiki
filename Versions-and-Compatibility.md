@@ -12,7 +12,7 @@ The matrix also shows versions of [ScalaTest](https://www.scalatest.org/user_gui
 
 ## Compatibility Matrix
 
-| scala2javaext-scalatest | scalatest | junit  | hamcrest |  
-| ------------------------| ----------| -------| -------- |
-| 1.0.0                   | 6.3.0     | 5.8.x  | 2.2.x    |
+| scala2javaext-scalatest | scala2java-spi | scalatest | junit    | hamcrest |  
+| ----------------------- | -------------- | --------- | -------- | -------- |
+| 1.0.0                   | 6.3.0          | 3.2.12    | 5.8.x    | 2.2.x    |
 
