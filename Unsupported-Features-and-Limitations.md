@@ -1,7 +1,7 @@
 ## Unsupported Features
 
 * There is (almost) no support for 'fixture' variants of the test registrations. This is because the extension cannot know where the fixture method is defined and what types it has.  
-The only thing it will do is properly translate the parameters passed to the test method, buit they will obviously not compile.
+The only thing it will do is properly translate the parameters passed to the test method, but it will not be runnable as-is.
 * Although many matchers are supported, some have no easy translation to Hamcrest and are currently unsupported. Others were skipped for now, as they are probably not commonly used.  
 * There is no support for `OptionValues`, `EitherValues` and `TryValues` because:
   * The extension currently cannot infer types of complex expressions and cannot know for certain when to translate the methods of these traits.
