@@ -8,12 +8,12 @@ In ScalaTest, tests are declared by so-called "registration" methods that run as
 There are several different styles supported for test registrations.  
 This extension will transform each supported style into a corresponding JUnit 5 test method or inner test class.  
 The supported styles are:  
-* FeatureSpec
-* FunSpec
-* FunSuite
-* FlatSpec
-* FreeSpec
-* WordSpec
+* `FeatureSpec`
+* `FunSpec`
+* `FunSuite`
+* `FlatSpec`
+* `FreeSpec`
+* `WordSpec`
 
 To see examples of the translated styles, refer to the integration tests.
 
