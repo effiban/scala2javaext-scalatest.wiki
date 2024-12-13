@@ -17,10 +17,10 @@ Note that the 'All' methods should be `static` in JUnit, but currently the exten
 
 | ScalaTest | JUnit |
 | --------- | ----- |
-| `protected def beforeEach(): Unit` | `@BeforeEach`<br>`protected void beforeEach()` |  
-| `protected def afterEach(): Unit` | `@AfterEach`<br>`protected void afterEach()` |  
-| `protected def beforeAll(): Unit` | `@BeforeAll`<br>`protected void beforeAll()` |  
-| `protected def beforeEach(): Unit` | `@AfterAll`<br>`protected void afterAll()` |  
+| `protected def beforeEach(): Unit` | `@BeforeEach`<br>`protected void doBeforeEach()` |  
+| `protected def afterEach(): Unit` | `@AfterEach`<br>`protected void doAfterEach()` |  
+| `protected def beforeAll(): Unit` | `@BeforeAll`<br>`protected void doBeforeAll()` |  
+| `protected def beforeEach(): Unit` | `@AfterAll`<br>`protected void doAfterAll()` |  
 
 ## Test Declarations
 
