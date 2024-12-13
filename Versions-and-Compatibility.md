@@ -14,6 +14,7 @@ The matrix also shows versions of [ScalaTest](https://www.scalatest.org/user_gui
 
 | scala2javaext-scalatest | scala2java-spi | scalatest | junit    | hamcrest |  
 | ----------------------- | -------------- | --------- | -------- | -------- |
+| 4.1.0                   | 10.2.1         | 3.2.12    | 5.8.x    | 2.2      |
 | 4.0.0                   | 10.1.0         | 3.2.12    | 5.8.x    | 2.2      |
 | 3.0.0                   | 8.0.0          | 3.2.12    | 5.8.x    | 2.2      |
 | 2.0.0                   | 7.0.0          | 3.2.12    | 5.8.x    | 2.2      |
